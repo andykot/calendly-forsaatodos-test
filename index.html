@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calendly – Forsa a Todos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Script global de Calendly -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 40px 20px;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #333;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 15px;
+      margin-bottom: 20px;
+      background: #0069ff;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+      border-radius: 8px;
+      cursor: pointer;
+      border: none;
+    }
+    .btn:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Reservas – Forsa a Todos</h1>
+
+  <div class="container">
+
+    <!-- ====================== -->
+    <!--       CITA ESPAÑA      -->
+    <!-- ====================== -->
+    <button class="btn"
+      onclick="Calendly.initPopupWidget({ url: 'https://calendly.com/forsaatodos' }); return false;">
+      Reservar cita – Equipo España
+    </button>
+
+    <!-- ========================= -->
+    <!--       CITA MARRUECOS      -->
+    <!-- ========================= -->
+    <button class="btn"
+      onclick="Calendly.initPopupWidget({ url: 'https://calendly.com/forsaatodos-idiomas' }); return false;">
+      Reservar cita – Equipo Marruecos
+    </button>
+
+  </div>
+
+</body>
+</html>
